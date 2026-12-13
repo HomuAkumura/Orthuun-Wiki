@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dungeons of Orthuun Wiki</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="layout">
+  <!-- SIDEBAR -->
+  <nav id="sidebar">
+    <a class="sitelogo" href="#page=home">
+      <span class="logo-title">⚔️ The Dungeons<br>of Orthuun</span>
+      <span class="logo-sub">Community Wiki · D&amp;D 5.5e</span>
+    </a>
+    <div class="searchbox">
+      <input type="text" id="searchInput" placeholder="Search the wiki…" autocomplete="off">
+      <div id="searchResults"></div>
+    </div>
+    <div id="navTree"><!-- filled by JS --></div>
+    <div class="sidebar-foot">Player-maintained · sourced from server channels</div>
+  </nav>
+
+  <!-- MAIN -->
+  <main id="main">
+    <button id="menuBtn" aria-label="Toggle menu">☰</button>
+    <article id="content"><!-- filled by JS --></article>
+    <footer id="sitefoot">The Dungeons of Orthuun — community wiki. All content sourced from the server's channels.</footer>
+  </main>
+</div>
+
+<script src="wiki.js"></script>
+</body>
+</html>
